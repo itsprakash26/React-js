@@ -1,0 +1,158 @@
+/* CSS Boilerplate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+  background: #fff;
+}
+
+/* Header */
+.header {
+  margin-bottom: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  margin-left: 75px;
+  background: orange;
+  color: white;
+  border-radius: 50%;
+  padding: 8px;
+  font-size: 18px;
+}
+
+.logo h1 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.card {
+  height: 140px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Image Cards */
+.image-card {
+  background: radial-gradient(circle at center, #2c3e50, #0f2027);
+  color: white;
+}
+
+.football {
+  background: radial-gradient(circle, #3a5f0b, #0f2027);
+}
+
+.cricket {
+  background: radial-gradient(circle, #1f4037, #0f2027);
+}
+
+.icon {
+  font-size: 28px;
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+}
+
+/* Orange Card */
+.orange-card {
+  background: #f7931e;
+  color: white;
+  flex-direction: column;
+}
+
+.orange-card h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.orange-card p {
+  font-size: 14px;
+}
+
+/* Light Card */
+.light-card {
+  background: #fff2e6;
+}
+
+.trophy {
+  font-size: 40px;
+  color: #f7931e;
+}
+
+/* Content */
+.content {
+  text-align: center;
+}
+
+.content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.content h2 span {
+  color: #f7931e;
+}
+
+.content p {
+  color: #555;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Button */
+.primary-btn {
+  width: 100%;
+  padding: 14px;
+  background: #f7931e;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.signin {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signin span {
+  color: #f7931e;
+  font-weight: 600;
+  cursor: pointer;
+}

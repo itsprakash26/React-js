@@ -1,0 +1,39 @@
+/* CSS Boilerplate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.nav{
+  display: flex;
+  background-color: lightgreen;
+  justify-content: space-between;
+  padding: 13px 20px;
+  align-items: center;
+
+}
+.light{
+  background-color: lightgreen;
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 20px;
+  align-items: center;
+
+}
+.dark{
+  background-color: darkgreen;
+   display: flex;
+  justify-content: space-between;
+  padding: 13px 20px;
+  align-items: center;
+}
+.nav2{
+  display: flex;
+  gap: 30px;
+}
